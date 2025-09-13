@@ -1,6 +1,6 @@
 "use client";
 // Update the import path to the correct location of CounterStore
-import useCourseStore from "../CounterStore";
+import useCourseStore from "./CounterStore";
 
 interface DropButtonProps {
   id: number;

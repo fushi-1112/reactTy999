@@ -1,6 +1,6 @@
 "use client";
 // Update the import path to the correct location of your store file
-import useCourseStore from "../CounterStore";
+import useCourseStore from "./CounterStore";
 import DropButton from "./DropButton";
 
 export default function CourseList() {

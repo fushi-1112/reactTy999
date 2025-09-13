@@ -1,8 +1,8 @@
 "use client";
-import CourseForm from "../src/assets/CourseForm";
-import CourseList from "../src/assets/todo/CourseList";
+import CourseForm from "./assets/Component/CourseForm";
+import CourseList from "./assets/Component/CourseList";
 import CourseDrop from "../src/assets/CourseDrop";
-import useCourseStore from "../src/assets/CounterStore";
+import useCourseStore from "./assets/Component/CounterStore";
 
 export default function Home() {
   const calculateGPA = useCourseStore((state) => state.calculateGPA);

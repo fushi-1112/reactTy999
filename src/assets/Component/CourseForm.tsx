@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import useCourseStore from "../assets/CounterStore";
+import useCourseStore from "./CounterStore";
 
 export default function CourseForm() {
   const addCourse = useCourseStore((state) => state.addCourse);

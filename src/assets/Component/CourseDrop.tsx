@@ -1,5 +1,5 @@
 "use client";
-import useCourseStore from "../assets/CounterStore";
+import useCourseStore from "./CounterStore";
 
 export default function CourseDrop() {
   const dropped = useCourseStore((state) => state.dropped);
